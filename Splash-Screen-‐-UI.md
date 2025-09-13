@@ -5,9 +5,9 @@ Let us assume you sucessfully flashed a bluetooth-capable LoRa device and downlo
 - Android: https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android
 
 Great! What can you do with it? The Client is designed to give you resilient, long range access to the MeshCore net so you can get in contact with other users. 
-
+<p align="center>
 <img width="108" height="246" alt="Meshcore_splashscreen" src="https://github.com/user-attachments/assets/53a8da28-3881-4eef-82bc-0f42e5725c49" />
-
+</p>
 Tap the "connect" - button to find your device. Bluetooth needs to be enabled on your phone. 
 
 <img width="108" height="246" alt="Meshcore_splashscreen_2" src="https://github.com/user-attachments/assets/cab51d62-e2c4-4adb-99dd-c9f84bbeebf4" />
