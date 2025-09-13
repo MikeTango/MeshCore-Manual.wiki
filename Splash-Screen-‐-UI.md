@@ -22,8 +22,8 @@ Our test device already shows 2 contacts, but we want to find more. The easiest 
 
 Now every device that has heard your advert locally will popup a "New Contact found" message
 
-*IMAGE MISSING BECAUSE MY NEXT RAK IS IN THE MAIL
+_IMAGE MISSING BECAUSE MY NEXT RAK IS IN THE MAIL_
 
 Users seeing this can choose to add you and make their own presence known, ignore you or just be busy with something else so it might not directly yield any results.
 
-The option "Advert-Flood routed" will send an advert out, and every repeater (which you don't know exist yet) will forward that message. Many more people could be reached that way. *I don't know if that is actually how it works
+The option "Advert-Flood routed" will send an advert out, and every repeater (which you don't know exist yet) will forward that message. Many more people could be reached that way. _I don't know if that is actually how it works_
