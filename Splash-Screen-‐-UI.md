@@ -26,4 +26,7 @@ _IMAGE MISSING BECAUSE MY NEXT RAK IS IN THE MAIL_
 
 Users seeing this can choose to add you and make their own presence known, ignore you or just be busy with something else so it might not directly yield any results.
 
-The option "Advert-Flood routed" will send an advert out, and every repeater (which you don't know exist yet) will forward that message. Many more people could be reached that way. _I don't know if that is actually how it works_
+The option "Advert-Flood routed" will send an advert out, and every repeater (which you don't know exist yet) will forward that message. Many more people could be reached that way. _I don't know if that is actually how it works or if you need known repeaters in your contact list_
+
+The option "Advert - to clipboard" will copy a rather complicated looking link to your clipboard so you can send it to a friend who isn't within reach. They can then import your contact details and try to establish a connection.
+
