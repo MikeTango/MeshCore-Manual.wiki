@@ -9,9 +9,11 @@ Great! What can you do with it? The Client is designed to give you resilient, lo
 <img width="108" height="246" alt="Meshcore_splashscreen" src="https://github.com/user-attachments/assets/53a8da28-3881-4eef-82bc-0f42e5725c49" />
 
 Tap the "connect" - button to find your device. Bluetooth needs to be enabled on your phone. 
+
 <img width="108" height="246" alt="Meshcore_splashscreen_2" src="https://github.com/user-attachments/assets/cab51d62-e2c4-4adb-99dd-c9f84bbeebf4" />
 
-After entering the PIN the phone should connect to the device.
+After entering the PIN the phone should connect to the device.  
+
 <img width="108" height="246" alt="Meshcore_splashscreen_3" src="https://github.com/user-attachments/assets/2aa408d8-a60a-4a10-858a-5843048af70a" />
 
 Our test device already shows 2 contacts, but we want to find more. The easiest way is via a zero hop advert, so others can see your device:
