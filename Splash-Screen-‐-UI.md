@@ -5,9 +5,9 @@ Let us assume you sucessfully flashed a bluetooth-capable LoRa device and downlo
 - Android: https://play.google.com/store/apps/details?id=com.liamcottle.meshcore.android
 
 Great! What can you do with it? The Client is designed to give you resilient, long range access to the MeshCore net so you can get in contact with other users. 
-<p align="center>
+
 <img width="108" height="246" alt="Meshcore_splashscreen" src="https://github.com/user-attachments/assets/53a8da28-3881-4eef-82bc-0f42e5725c49" />
-</p>
+
 Tap the "connect" - button to find your device. Bluetooth needs to be enabled on your phone. 
 
 <img width="108" height="246" alt="Meshcore_splashscreen_2" src="https://github.com/user-attachments/assets/cab51d62-e2c4-4adb-99dd-c9f84bbeebf4" />
@@ -16,9 +16,14 @@ After entering the PIN the phone should connect to the device.
 
 <img width="108" height="246" alt="Meshcore_splashscreen_3" src="https://github.com/user-attachments/assets/2aa408d8-a60a-4a10-858a-5843048af70a" />
 
-Our test device already shows 2 contacts, but we want to find more. The easiest way is via a zero hop advert, so others can see your device:
+Our test device already shows 2 contacts, but we want to find more. The easiest way is via a zero hop advert, so others can see your device. 
 
 <img width="108" height="246" alt="Meshcore_splashscreen_4" src="https://github.com/user-attachments/assets/7aefb5a1-c25b-43ad-aa55-a7ca2031fc6e" />
 
+Now every device that has heard your advert locally will popup a "New Contact found" message
 
+*IMAGE MISSING BECAUSE MY NEXT RAK IS IN THE MAIL
 
+Users seeing this can choose to add you and make their own presence known, ignore you or just be busy with something else so it might not directly yield any results.
+
+The option "Advert-Flood routed" will send an advert out, and every repeater (which you don't know exist yet) will forward that message. Many more people could be reached that way. *I don't know if that is actually how it works
