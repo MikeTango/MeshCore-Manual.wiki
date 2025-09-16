@@ -16,6 +16,8 @@ After entering the PIN the phone should connect to the device.
 
 <img width="108" height="246" alt="Meshcore_splashscreen_3" src="https://github.com/user-attachments/assets/2aa408d8-a60a-4a10-858a-5843048af70a" />
 
+###Advert button
+
 Our test device already shows 2 contacts, but we want to find more. The easiest way is via a zero hop advert, so others can see your device. 
 
 <img width="108" height="246" alt="Meshcore_splashscreen_4" src="https://github.com/user-attachments/assets/7aefb5a1-c25b-43ad-aa55-a7ca2031fc6e" />
@@ -29,4 +31,18 @@ Users seeing this can choose to add you and make their own presence known, ignor
 The option "Advert-Flood routed" will send an advert out, and every repeater (which you don't know exist yet) will forward that message. Many more people could be reached that way. _I don't know if that is actually how it works or if you need known repeaters in your contact list_
 
 The option "Advert - to clipboard" will copy a rather complicated looking link to your clipboard so you can send it to a friend who isn't within reach. They can then import your contact details and try to establish a connection.
+
+###Settings menu
+
+<img width="216" height="492" alt="signal-2025-09-16-152813" src="https://github.com/user-attachments/assets/a531dd4b-0562-46dd-92cb-23bc11894617" />
+The cogwheel button brings you in the settings menu of the companion radio / UI. 
+
+This submenu starts with another way to make contact - a QR code that another user can scan and add you as a contact.
+
+_UI DESIGNER MIGHT MOVE THAT INTO THE ADVERT MENU?_
+
+Your details are shown, you can set your position by tapping the map icon to the right of the latitude/longitude info.
+
+
+
 
